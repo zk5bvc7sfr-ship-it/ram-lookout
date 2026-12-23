@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAM Lookout: Hilfe</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fond: #f6f7fa; --carte: #ffffff; --texte: #171a21; --discret: #565d6b;
+    --trait: #dfe3ea; --accent: #1f56d8; --sur-accent: #ffffff; --attention: #8a4a00; --attention-fond: #fff0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fond: #0d1017; --carte: #171b24; --texte: #eef1f6; --discret: #a7afbd;
+      --trait: #2a303c; --accent: #8db1ff; --sur-accent: #0d1017; --attention: #ffc37a; --attention-fond: #3a2810;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fond); color: var(--texte);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding-top: 3rem; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+  h2 { font-size: 1.45rem; line-height: 1.3; margin: 3rem 0 .75rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .date { color: var(--discret); }
+  .resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem 1.25rem .5rem; margin: 1.75rem 0; }
+  .resume h2 { margin-top: 0; font-size: 1.2rem; }
+  nav ul { list-style: none; padding: 0; }
+  nav a { display: inline-block; padding: .45rem 0; }
+  .tableau { overflow-x: auto; margin: 0 0 1rem; border: 1px solid var(--trait); border-radius: 14px; background: var(--carte); }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+  tr:last-child td, tr:last-child th { border-bottom: 0; }
+  thead th { color: var(--discret); font-weight: 600; }
+  tbody th { font-weight: 600; min-width: 8.5rem; }
+  @media (max-width: 34rem) {
+    table, tbody, tr, th, td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody tr { padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+    tbody tr:last-child { border-bottom: 0; }
+    th, td { border: 0; padding: 0; }
+    td + td { color: var(--discret); }
+  }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--trait); color: var(--discret); }
+  .contact { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem; margin: 1.75rem 0; }
+  .contact h2 { margin-top: 0; font-size: 1.2rem; }
+  .contact p:last-child { margin-bottom: 0; }
+  .bouton { display: inline-block; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; border-radius: 12px; padding: .75rem 1.1rem; min-height: 2.75rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav aria-label="Sprache" style="max-width: 44rem; margin: 0 auto; padding: .5rem 1.25rem 0; color: var(--discret);"><p style="margin: 0;"><a href="../" hreflang="fr" lang="fr">Français</a> · <strong lang="de" aria-current="page">Deutsch</strong> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <a href="../en/" hreflang="en" lang="en">English</a></p></nav>
+<header>
+  <h1>RAM Lookout: Hilfe</h1>
+  <p class="date">Für die Mac-App.</p>
+</header>
+
+<main>
+
+<section class="contact" aria-labelledby="contact">
+  <h2 id="contact">Eine Frage, ein Problem, eine Idee?</h2>
+  <p>Schreiben Sie an Christophe Lenfant, den Anbieter der App:</p>
+  <p><a class="bouton" href="mailto:contactcjml.app@icloud.com?subject=RAM%20Lookout%3A%20Hilfe">contactcjml.app@icloud.com</a></p>
+  <p>Teilen Sie uns mit, welchen Mac und welche Version von macOS Sie verwenden und was Sie gerade getan haben, als das Problem auftrat. Der Anbieter antwortet auf Französisch.</p>
+  <p>Telefon und Postanschrift: in der App unter „Datenschutz und Hilfe“.</p>
+</section>
+
+<h2 id="questions">Häufige Fragen</h2>
+
+<h3>Was ist Swap?</h3>
+<p>Wenn der RAM voll ist, schreibt macOS einen Teil des Speichers auf die SSD: Das ist der Swap. Ab und zu ist das normal. Wenn er oft wiederkommt, kann der Mac langsamer werden, und die SSD wird stärker beansprucht. Am einfachsten ist es, die App zu beenden, die am meisten Speicher verwendet.</p>
+
+<h3>Kann RAM Lookout den Speicher freigeben?</h3>
+<p>Nein. Die App zeigt, zählt und informiert. Sie beendet nichts und ändert nichts: Sie entscheiden selbst.</p>
+
+<h3>Der SSD-Zähler bleibt auf null</h3>
+<p>Das ist ein gutes Zeichen: macOS hat den Swap nicht gebraucht. Der Zähler addiert, was der Swap schreibt, solange RAM Lookout geöffnet ist, auch bei geschlossenem Fenster. Damit Ihnen nichts entgeht, aktivieren Sie unten im Fenster „RAM Lookout bei der Anmeldung öffnen“.</p>
+
+<h3>Ich erhalte keinen Hinweis</h3>
+<ul>
+  <li>Aktivieren Sie unten im Fenster „Hinweis anzeigen, wenn der Swap startet“.</li>
+  <li>Erlauben Sie die Mitteilungen in den Systemeinstellungen unter Mitteilungen, RAM Lookout.</li>
+  <li>Wenn Sie einen Fokus wie „Nicht stören“ verwenden, fügen Sie RAM Lookout zu den Ausnahmen hinzu.</li>
+  <li>Kleine Schreibvorgänge unter 50 MB lösen keinen Hinweis aus. Es gibt höchstens einen Hinweis alle 5 Minuten.</li>
+</ul>
+
+<h3>Ich sehe das Symbol nicht in der Menüleiste</h3>
+<p>Wenn es viele Symbole gibt, kann macOS einige ausblenden, vor allem auf einem MacBook mit Kameraaussparung. Öffnen Sie RAM Lookout noch einmal aus dem Ordner Programme: Das Fenster der App wird angezeigt.</p>
+
+<h3>Eine App zeigt weniger Speicher an als in der Aktivitätsanzeige</h3>
+<p>macOS zeigt RAM Lookout nur den Hauptteil jeder App. Ihre Nebenprozesse, wie die Tabs eines Browsers, und ihr komprimierter Speicher werden nicht mitgezählt.</p>
+
+<h3>Wie füge ich das Widget hinzu?</h3>
+<p>Das Widget gehört zur Vollversion. Klicken Sie mit der rechten Maustaste auf den Schreibtisch, wählen Sie „Widgets bearbeiten“ und suchen Sie dann nach RAM Lookout.</p>
+
+<h3>Ich habe bezahlt, aber die Vollversion ist gesperrt</h3>
+<p>Prüfen Sie, ob der Mac den Apple Account verwendet, mit dem der Kauf getätigt wurde. Öffnen Sie dann in der App „Vollversion …“ und klicken Sie auf „Kauf wiederherstellen“.</p>
+
+<h3>Wie beantrage ich eine Rückerstattung?</h3>
+<p>Zahlungen und Rückerstattungen werden von Apple abgewickelt: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. Es gibt kein Abo, das Sie kündigen müssten.</p>
+
+<h3>Wie lösche ich alles?</h3>
+<p>„Datenschutz und Hilfe“ unten im Fenster, dann „Alles löschen …“. Tun Sie das, bevor Sie die App löschen.</p>
+
+<h2 id="suite">Datenschutz und Bedingungen</h2>
+<p><a href="../../confidentialite/de/">Was die App mit Ihren Daten macht, Ihre Rechte und die Nutzungsbedingungen</a></p>
+
+</main>
+
+<footer>
+  <p>RAM Lookout, App für den Mac. Mac und macOS sind Marken von Apple Inc.</p>
+</footer>
+</body>
+</html>

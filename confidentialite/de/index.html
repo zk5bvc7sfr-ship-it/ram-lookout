@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAM Lookout: Datenschutz und Nutzungsbedingungen</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fond: #f6f7fa; --carte: #ffffff; --texte: #171a21; --discret: #565d6b;
+    --trait: #dfe3ea; --accent: #1f56d8; --sur-accent: #ffffff; --attention: #8a4a00; --attention-fond: #fff0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fond: #0d1017; --carte: #171b24; --texte: #eef1f6; --discret: #a7afbd;
+      --trait: #2a303c; --accent: #8db1ff; --sur-accent: #0d1017; --attention: #ffc37a; --attention-fond: #3a2810;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fond); color: var(--texte);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding-top: 3rem; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+  h2 { font-size: 1.45rem; line-height: 1.3; margin: 3rem 0 .75rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .date { color: var(--discret); }
+  .resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem 1.25rem .5rem; margin: 1.75rem 0; }
+  .resume h2 { margin-top: 0; font-size: 1.2rem; }
+  nav ul { list-style: none; padding: 0; }
+  nav a { display: inline-block; padding: .45rem 0; }
+  .tableau { overflow-x: auto; margin: 0 0 1rem; border: 1px solid var(--trait); border-radius: 14px; background: var(--carte); }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+  tr:last-child td, tr:last-child th { border-bottom: 0; }
+  thead th { color: var(--discret); font-weight: 600; }
+  tbody th { font-weight: 600; min-width: 8.5rem; }
+  @media (max-width: 34rem) {
+    table, tbody, tr, th, td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody tr { padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+    tbody tr:last-child { border-bottom: 0; }
+    th, td { border: 0; padding: 0; }
+    td + td { color: var(--discret); }
+  }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--trait); color: var(--discret); }
+  .contact { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem; margin: 1.75rem 0; }
+  .contact h2 { margin-top: 0; font-size: 1.2rem; }
+  .contact p:last-child { margin-bottom: 0; }
+  .bouton { display: inline-block; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; border-radius: 12px; padding: .75rem 1.1rem; min-height: 2.75rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav aria-label="Sprache" style="max-width: 44rem; margin: 0 auto; padding: .5rem 1.25rem 0; color: var(--discret);"><p style="margin: 0;"><a href="../" hreflang="fr" lang="fr">Français</a> · <strong lang="de" aria-current="page">Deutsch</strong> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <a href="../en/" hreflang="en" lang="en">English</a></p></nav>
+<header>
+  <h1>RAM Lookout: Datenschutz und Nutzungsbedingungen</h1>
+  <p class="date">Fassung vom 23. Dezember 2026. Gültig für die Mac-App in allen Ländern, in denen sie angeboten wird.</p>
+</header>
+
+<main>
+
+<section class="resume" aria-labelledby="essentiel">
+  <h2 id="essentiel">Das Wichtigste</h2>
+  <ul>
+    <li>Alles, was RAM Lookout erfasst, bleibt <strong>auf Ihrem Mac</strong>. Der Anbieter erhält nichts und kann nichts lesen.</li>
+    <li>Kein Account, keine Werbung, kein Werkzeug, das misst, was Sie tun, kein Verkauf von Daten.</li>
+    <li>RAM Lookout beobachtet den Speicher. Die App beendet keine anderen Apps, löscht keine Dateien und gibt den Speicher nicht an Ihrer Stelle frei.</li>
+  </ul>
+</section>
+
+<nav aria-label="Inhalt">
+  <ul>
+    <li><a href="#confidentialite">1. Datenschutz</a></li>
+    <li><a href="#droits">2. Ihre Rechte</a></li>
+    <li><a href="#conditions">3. Nutzungsbedingungen</a></li>
+    <li><a href="#contact">4. Kontakt</a></li>
+  </ul>
+</nav>
+
+<h2 id="confidentialite">1. Datenschutz</h2>
+
+<h3>Wer verantwortlich ist</h3>
+<p>RAM Lookout wird von Christophe Lenfant, Privatperson, in der Schweiz herausgegeben. Die Kontaktdaten stehen am Ende dieser Seite.</p>
+
+<h3>Was die App erfasst</h3>
+<div class="tableau">
+<table>
+  <thead><tr><th scope="col">Daten</th><th scope="col">Einzelheiten</th><th scope="col">Wie lange</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Swap-Verlauf</th><td>Uhrzeit, Dauer, Anteil des verwendeten RAM, Druck, auf die SSD geschriebene Menge und Name der App, die in diesem Moment am meisten Speicher verwendet hat</td><td>30 Tage</td></tr>
+    <tr><th scope="row">SSD-Zähler</th><td>Vom Swap pro Tag geschriebene Menge und gezählte Dauer</td><td>etwa 13 Monate</td></tr>
+    <tr><th scope="row">Diagramm</th><td>Speicherdruck, in 5-Minuten-Abschnitten</td><td>24 Stunden</td></tr>
+    <tr><th scope="row">Ihre Einstellungen</th><td>Hinweis aktiviert oder nicht, Startbildschirm bereits gesehen</td><td>solange Sie die App behalten</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Diese Informationen werden in dem Ordner gespeichert, den macOS auf Ihrem Mac für RAM Lookout reserviert. Eine kleine Zusammenfassung wird mit dem Widget von RAM Lookout auf demselben Mac geteilt. Wenn Sie Ihren Mac sichern, zum Beispiel mit Time Machine, kann die Sicherung eine Kopie davon enthalten.</p>
+<p>Die Liste der geöffneten Apps mit dem Speicher, den sie verwenden, wird nur angezeigt. RAM Lookout liest weder Ihre Dateien noch den Inhalt Ihrer Apps.</p>
+
+<h3>Berechtigungen</h3>
+<p>Beide sind optional. Wenn Sie ablehnen, funktioniert der Rest der App.</p>
+<ul>
+  <li><strong>Mitteilungen</strong>: um Sie zu informieren, wenn der Swap startet. Sie werden auf Ihrem Mac erstellt.</li>
+  <li><strong>Öffnen bei der Anmeldung am Mac</strong>: damit die Überwachung läuft, ohne dass Sie daran denken müssen.</li>
+</ul>
+
+<h3>Was Ihren Mac verlassen kann</h3>
+<ul>
+  <li><strong>Eine Tabelle, die Sie exportieren</strong>: Sie wird nur dort gespeichert, wo Sie es wählen.</li>
+  <li><strong>Der Kauf der Vollversion</strong>: Apple kümmert sich um die Zahlung. Die App fragt bei Apple nach, ob der Kauf gültig ist. Der Anbieter sieht weder Ihre Karte noch Ihren Namen; er erhält nur zusammengefasste Verkaufszahlen.</li>
+</ul>
+<p>Der Anbieter hat keinen Server. Die App enthält kein Programm einer anderen Firma: weder Werbung noch Statistik noch soziale Netzwerke.</p>
+
+<h3>Berichte von Apple</h3>
+<p>Wenn Sie in den Einstellungen Ihres Mac zugestimmt haben, Analysedaten mit Entwicklern zu teilen, kann Apple dem Anbieter Absturzberichte und zusammengefasste Zahlen übermitteln. Diese Wahl lässt sich in den Einstellungen des Mac ändern.</p>
+
+<h3>Wenn Sie uns schreiben</h3>
+<p>Ihre E-Mail-Adresse und Ihre Nachricht dienen nur dazu, Ihnen zu antworten. Sie werden spätestens 12 Monate nach dem Ende des Austauschs gelöscht. Die Rechtsgrundlage ist das berechtigte Interesse, Ihre Anfrage zu beantworten.</p>
+
+<h3>Wie Sie alles löschen</h3>
+<p>Öffnen Sie in RAM Lookout unten im Fenster „Datenschutz und Hilfe“ und dann „Alles löschen …“. Der Verlauf, der Zähler und das Diagramm werden gelöscht. Ihr Kauf, der bei Apple gespeichert ist, bleibt gültig. Tun Sie das, bevor Sie die App löschen: macOS kann ihre Dateien auf dem Mac zurücklassen.</p>
+
+<h3>Kinder</h3>
+<p>Die App richtet sich nicht speziell an Kinder und fragt sie nach keinerlei Informationen.</p>
+
+<h3>Diese Seite</h3>
+<p>Diese Seite verwendet weder Cookies noch Messwerkzeuge. Sie wird von GitHub gehostet. GitHub speichert die IP-Adresse der Besucher aus Sicherheitsgründen: siehe <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">die Datenschutzerklärung von GitHub</a>.</p>
+
+<h2 id="droits">2. Ihre Rechte</h2>
+<p>Die europäische Datenschutz-Grundverordnung (DSGVO) und das Schweizer Datenschutzgesetz (DSG) geben Ihnen das Recht, Auskunft über Ihre Daten, ihre Berichtigung, ihre Löschung, eine Einschränkung ihrer Verwendung oder eine Kopie zu verlangen und ihrer Verwendung zu widersprechen.</p>
+<p>Für alles, was in der App ist, tun Sie das selbst: Der Anbieter hat keinen Zugriff darauf. Für eine Nachricht, die Sie uns geschickt haben, schreiben Sie uns: Wir antworten innerhalb eines Monats.</p>
+<p>Es wird keine automatische Entscheidung über Sie getroffen.</p>
+<p>Sie können sich auch an eine Behörde wenden:</p>
+<ul>
+  <li>in der Schweiz an den <a href="https://www.edoeb.admin.ch/de">Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)</a>;</li>
+  <li>in der Europäischen Union an <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">die Behörde Ihres Landes</a>, in Deutschland zum Beispiel an die Datenschutzbehörde Ihres Bundeslandes.</li>
+</ul>
+
+<h2 id="conditions">3. Nutzungsbedingungen</h2>
+
+<h3>Wozu die App dient</h3>
+<p>RAM Lookout zeigt den Zustand des Speichers Ihres Mac: RAM, Druck, Swap und die vom Swap auf die SSD geschriebene Menge. Die App informiert Sie, wenn der Swap startet. Was Sie dann tun, entscheiden Sie selbst.</p>
+
+<h3>Was die Zahlen aussagen</h3>
+<ul>
+  <li>RAM, Druck und Swap stammen aus den Zählern von macOS.</li>
+  <li>Der SSD-Zähler addiert nur, was der Swap schreibt, solange RAM Lookout geöffnet ist. Er zählt die anderen Schreibvorgänge nicht mit und misst weder die Abnutzung noch die Lebensdauer der SSD.</li>
+  <li>Bei jeder App wird nur der Hauptteil gezählt: Die tatsächliche Summe kann höher sein.</li>
+  <li>Es kann vorkommen, dass ein Hinweis nicht angezeigt wird: Mitteilungen ausgeschaltet, Fokus aktiv, App beendet.</li>
+</ul>
+
+<h3>Lizenz</h3>
+<p>Die App wird Ihnen lizenziert, nicht verkauft, gemäss dem <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Lizenzvertrag von Apple</a> (auf Englisch). Die vorliegenden Bedingungen ergänzen ihn.</p>
+
+<h3>Vollversion und Preis</h3>
+<p>RAM, Druck, das 24-Stunden-Diagramm, der Swap in Echtzeit, die Hinweise und die Liste der geöffneten Apps sind kostenlos. Der SSD-Schreibzähler, der Swap-Verlauf, das Widget und der Export erfordern die Vollversion: <strong>ein einmaliger Kauf, kein Abo</strong>.</p>
+<p>Der Preis wird vor dem Kauf in der App angezeigt. Die Zahlung erfolgt bei Apple, mit Ihrem Apple Account. „Kauf wiederherstellen“ findet den Kauf auf einem anderen Mac mit demselben Account wieder. Für eine Rückerstattung wenden Sie sich an Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+
+<h3>Haftung</h3>
+<p>Die App ist mit Sorgfalt gemacht, sie kann aber Fehler enthalten oder unterbrochen werden. Soweit das Gesetz es erlaubt, haftet der Anbieter nicht für Schäden durch eine falsche Verwendung oder durch einen Datenverlust. Nichts hier schränkt die Rechte ein, die Ihnen das Gesetz Ihres Landes als Verbraucherin oder Verbraucher gibt.</p>
+
+<h3>Änderungen</h3>
+<p>Wenn sich diese Seite ändert, wird die neue Fassung hier mit ihrem Datum veröffentlicht.</p>
+
+<h3>Anwendbares Recht</h3>
+<p>Diese Bedingungen unterliegen dem Schweizer Recht. Wenn Sie Verbraucherin oder Verbraucher in der Europäischen Union sind, behalten Sie den Schutz der Gesetze Ihres Landes und können dessen Gerichte anrufen.</p>
+
+<h2 id="contact">4. Kontakt</h2>
+<p>
+  Christophe Lenfant<br>
+  E-Mail: <a href="mailto:contactcjml.app@icloud.com?subject=RAM%20Lookout">contactcjml.app@icloud.com</a><br>
+  Telefon und Postanschrift: in der App unter „Datenschutz und Hilfe“
+</p>
+<p>Der Anbieter antwortet auf Französisch. <a href="../../assistance/de/">Hilfeseite</a></p>
+
+</main>
+
+<footer>
+  <p>RAM Lookout, App für den Mac. Mac, macOS und Time Machine sind Marken von Apple Inc.</p>
+</footer>
+</body>
+</html>
